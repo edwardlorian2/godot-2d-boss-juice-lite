@@ -1,0 +1,9 @@
+# Keep Asset Library download ZIP strictly limited to addons/boss_juice_lite/!
+/.* export-ignore
+/README.md export-ignore
+/LICENSE export-ignore
+/SUBMISSION_FORM_COPY.md export-ignore
+/icon_16x9.png export-ignore
+/project.godot export-ignore
+/demo export-ignore
+*.import export-ignore

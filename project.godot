@@ -1,0 +1,25 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="2D Boss Juice Lite Demo"
+run/main_scene="res://demo/demo_combat.tscn"
+config/features=PackedStringArray("4.3")
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/boss_juice_lite/plugin.cfg")
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
